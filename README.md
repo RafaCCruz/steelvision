@@ -3,6 +3,8 @@
 Sistema de visão computacional que classifica defeitos superficiais em chapas e bobinas de aço
 (trinca, inclusão, arranhão, carepa, mancha de oxidação) e apoia a decisão de qualidade em usinas siderúrgicas.
 
+![Demonstração do painel: tira de aço sob um laser que detecta defeitos](docs/demo.gif)
+
 ## Problema
 Em usinas, a inspeção superficial manual é lenta, subjetiva e varia entre turnos. Defeitos que passam
 adiante geram retrabalho, rebaixamento de produto e reclamações de clientes.
