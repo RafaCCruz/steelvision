@@ -14,6 +14,7 @@ adiante geram retrabalho, rebaixamento de produto e reclamações de clientes.
 - **Mapas CAM**: mostram *onde* o modelo enxergou o defeito (explicabilidade para o inspetor).
 - **Regra de confiança**: previsões abaixo de 80% vão para revisão humana.
 - **Painel Streamlit** com inspeção unitária, simulação de linha por turno com alertas e métricas do modelo.
+- **Movimento com controle:** fundo fluido, inclinação leve dos cartões e brilho que segue o mouse. O botão "Movimento" (canto superior direito) liga ou reduz os efeitos; ele começa na preferência de acessibilidade do sistema.
 
 ## Como rodar
 ```bash
